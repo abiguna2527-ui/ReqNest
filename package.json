@@ -1,0 +1,27 @@
+{
+  "name": "rest-api-practice-backend",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Fastify REST API for practicing requests in Postman.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "fastify",
+    "rest-api",
+    "postman",
+    "learning"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1",
+    "socket.io": "^4.8.4"
+  }
+}
